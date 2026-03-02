@@ -11,9 +11,9 @@ A machine learning project that detects whether a news article is Fake or Real.
 ## 📊 Results
 | Model | Accuracy | Verdict |
 |-------|----------|---------|
-| Logistic Regression | - | - |
-| Naive Bayes | - | - |
-| SVM | - | - |
+| Logistic Regression | 98.79% | Strong |
+| Naive Bayes | 93.57% | Fast but less accurate |
+| SVM | 99.52% | WINNER ✅ |
 
 ## 🛠️ Libraries Used
 - pandas, numpy - for data handling
